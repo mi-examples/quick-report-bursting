@@ -1,4 +1,13 @@
 # Quick Report Bursting Portal Page
+
+## ⚠️ Disclaimer
+
+This repository is provided as an example only. It is not actively maintained, and its
+dependencies (npm packages and any bundled third-party libraries) are not monitored or
+updated for security vulnerabilities, so it may contain components with known security issues.
+Use it at your own risk, and review and update all dependencies before using any part of it
+in your own environment.
+
 ## Introduction
 A Burst is a collection of content sent to users on a schedule. Quick Report Bursting allows you to create Bursts in just a few clicks, directly including BI tool Objects (reports, dashboards, metrics) into Bursts. You do not need to create an External Report for each new element – it is done automatically using External Report Templates, making the process more rapid and convenient. 
 
@@ -92,5 +101,3 @@ Once you have made all the changes, click **[Save]**.
 1. To display the Portal Page, select **[View]** in the **_Portal Page Editor_**. 
 <br>
 The Quick Report Bursting Portal Page is displayed. 
-
-
